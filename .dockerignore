@@ -1,0 +1,12 @@
+**
+!requirements.txt
+!alembic.ini
+!alembic/**
+!backend/**
+!scripts/**
+!frontend/*.tsx
+!frontend/*.js
+!frontend/*.css
+!frontend/*.json
+!frontend/index.html
+**/__pycache__

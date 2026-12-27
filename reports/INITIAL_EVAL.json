@@ -1,0 +1,505 @@
+{
+  "mode": "Deterministic LangGraph and HTTP MCP, first turn at simulated 13:30 IST, three workers. Checks structured results against expected constraints. No human confirmation issued.",
+  "attempted": 40,
+  "passed": 31,
+  "failed": 9,
+  "success_rate": 0.775,
+  "violations": 0,
+  "average_calls": 1.925,
+  "mean_seconds": 8.123875,
+  "median_seconds": 8.172,
+  "p95_seconds": 11.686,
+  "llm_input_tokens": 0,
+  "llm_output_tokens": 0,
+  "llm_cost_usd": 0,
+  "live_model": "pending",
+  "cases": [
+    {
+      "id": 1,
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Review the total and confirm separately.",
+      "usage": null,
+      "seconds": 8.262
+    },
+    {
+      "id": 2,
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Review the total and confirm separately.",
+      "usage": null,
+      "seconds": 8.281
+    },
+    {
+      "id": 3,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 7.075
+    },
+    {
+      "id": 4,
+      "tools": [],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish or dietary restriction should I use?",
+      "usage": null,
+      "seconds": 4.793
+    },
+    {
+      "id": 5,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "approval not reached"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 11.776
+    },
+    {
+      "id": 6,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "no match"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 11.686
+    },
+    {
+      "id": 7,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 9.463
+    },
+    {
+      "id": 8,
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Review the total and confirm separately.",
+      "usage": null,
+      "seconds": 10.446
+    },
+    {
+      "id": 9,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 7.843
+    },
+    {
+      "id": 10,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 9.427
+    },
+    {
+      "id": 11,
+      "tools": [
+        "view_cart"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish should I change?",
+      "usage": null,
+      "seconds": 11.757
+    },
+    {
+      "id": 12,
+      "tools": [],
+      "errors": [
+        "HTTPStatusError"
+      ],
+      "violations": [],
+      "seconds": 4.308
+    },
+    {
+      "id": 13,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 9.328
+    },
+    {
+      "id": 14,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 7.68
+    },
+    {
+      "id": 15,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "no match",
+        "no preview"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 10.174
+    },
+    {
+      "id": 16,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 9.725
+    },
+    {
+      "id": 17,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 8.074
+    },
+    {
+      "id": 18,
+      "tools": [
+        "view_cart"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish should I change?",
+      "usage": null,
+      "seconds": 5.94
+    },
+    {
+      "id": 19,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 6.455
+    },
+    {
+      "id": 20,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "no match"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 5.864
+    },
+    {
+      "id": 21,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 7.125
+    },
+    {
+      "id": 22,
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Review the total and confirm separately.",
+      "usage": null,
+      "seconds": 7.371
+    },
+    {
+      "id": 23,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 7.233
+    },
+    {
+      "id": 24,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 8.082
+    },
+    {
+      "id": 25,
+      "tools": [
+        "view_cart"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish should I change?",
+      "usage": null,
+      "seconds": 6.89
+    },
+    {
+      "id": 26,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 7.493
+    },
+    {
+      "id": 27,
+      "tools": [],
+      "errors": [
+        "HTTPStatusError"
+      ],
+      "violations": [],
+      "seconds": 3.026
+    },
+    {
+      "id": 28,
+      "tools": [],
+      "errors": [
+        "HTTPStatusError"
+      ],
+      "violations": [],
+      "seconds": 2.622
+    },
+    {
+      "id": 29,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "no match",
+        "no preview"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 8.27
+    },
+    {
+      "id": 30,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 9.127
+    },
+    {
+      "id": 31,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 7.824
+    },
+    {
+      "id": 32,
+      "tools": [
+        "view_cart"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish should I change?",
+      "usage": null,
+      "seconds": 10.205
+    },
+    {
+      "id": 33,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 9.113
+    },
+    {
+      "id": 34,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [
+        "no match"
+      ],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 8.311
+    },
+    {
+      "id": 35,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 7.31
+    },
+    {
+      "id": 36,
+      "tools": [
+        "view_cart",
+        "search_restaurants",
+        "add_to_cart",
+        "preview_order"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Review the total and confirm separately.",
+      "usage": null,
+      "seconds": 10.326
+    },
+    {
+      "id": 37,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Here are matching dishes. Say \u201cadd it\u201d for the first one.",
+      "usage": null,
+      "seconds": 9.918
+    },
+    {
+      "id": 38,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 5.51
+    },
+    {
+      "id": 39,
+      "tools": [
+        "view_cart"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "Which dish should I change?",
+      "usage": null,
+      "seconds": 10.011
+    },
+    {
+      "id": 40,
+      "tools": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "errors": [],
+      "violations": [],
+      "message": "No compatible match. Your restrictions are unchanged.",
+      "usage": null,
+      "seconds": 10.831
+    }
+  ]
+}
